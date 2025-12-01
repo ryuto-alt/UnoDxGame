@@ -1,0 +1,62 @@
+{
+    "objects": [
+        {
+            "active": true,
+            "components": [],
+            "layer": 1,
+            "name": "DirectionalLight",
+            "transform": {
+                "position": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "rotation": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            }
+        },
+        {
+            "active": true,
+            "components": [
+                {
+                    "type": "AnimatorComponent"
+                },
+                {
+                    "modelPath": "assets/model/testmodel/Enemy_Test/Enemy_Walk.gltf",
+                    "type": "SkinnedMeshRenderer"
+                }
+            ],
+            "layer": 1,
+            "name": "Enemy",
+            "transform": {
+                "position": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "rotation": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                "scale": [
+                    0.10000000149011612,
+                    0.10000000149011612,
+                    0.10000000149011612
+                ]
+            }
+        }
+    ],
+    "scene_name": "Scene",
+    "version": "1.0"
+}
